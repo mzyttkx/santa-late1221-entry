@@ -6,8 +6,10 @@ const OUTPUT_FILENAME = "entry.txt";
 
 // Doorstep voice: a modern obstacle (the doorbell camera) forces Santa
 // into the undignified logistics of a parcel thief, which is the laugh.
+// Revised after a first run: "covers the roof" explains why he could
+// not just land anyway, and the sack completes the porch-pirate image.
 const LINE =
-  "Sorry I'm late: your roof had a Ring camera, so I parked the sleigh two streets over and jogged the rest like a porch pirate.";
+  "Sorry I'm late: your Ring camera covers the roof, so I parked the sleigh two streets over and jogged in like a porch pirate with a sack.";
 
 function resolveOutputDir(): string {
   return process.env.OUTPUT_DIR || process.env.MAKEFUN_OUTPUT_DIR || "/output";
